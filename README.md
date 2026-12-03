@@ -182,11 +182,11 @@ Full details (versions, downloads, license) are in the Open Source Packages tabl
 ### 📡 Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#152](https://github.com/mcpsmiths/cost-guard-mcp/pull/152) in [mcpsmiths/cost-guard-mcp](https://github.com/mcpsmiths/cost-guard-mcp)
-2. 🎉 Merged PR [#151](https://github.com/mcpsmiths/cost-guard-mcp/pull/151) in [mcpsmiths/cost-guard-mcp](https://github.com/mcpsmiths/cost-guard-mcp)
-3. ℹ️ Labeled PR [#152](https://github.com/mcpsmiths/cost-guard-mcp/pull/152) in [mcpsmiths/cost-guard-mcp](https://github.com/mcpsmiths/cost-guard-mcp)
-4. ℹ️ Labeled PR [#152](https://github.com/mcpsmiths/cost-guard-mcp/pull/152) in [mcpsmiths/cost-guard-mcp](https://github.com/mcpsmiths/cost-guard-mcp)
-5. 💪 Opened PR [#152](https://github.com/mcpsmiths/cost-guard-mcp/pull/152) in [mcpsmiths/cost-guard-mcp](https://github.com/mcpsmiths/cost-guard-mcp)
+1. 🎉 Merged PR [#388](https://github.com/sairam0424/anvilry/pull/388) in [sairam0424/anvilry](https://github.com/sairam0424/anvilry)
+2. 🎉 Merged PR [#389](https://github.com/sairam0424/anvilry/pull/389) in [sairam0424/anvilry](https://github.com/sairam0424/anvilry)
+3. 🚀 Published release [v3.19.0 — an Appearance dialog for the accent colour](https://github.com/sairam0424/anvilry/releases/tag/v3.19.0) in [sairam0424/anvilry](https://github.com/sairam0424/anvilry)
+4. 💪 Opened PR [#389](https://github.com/sairam0424/anvilry/pull/389) in [sairam0424/anvilry](https://github.com/sairam0424/anvilry)
+5. 🎉 Merged PR [#387](https://github.com/sairam0424/anvilry/pull/387) in [sairam0424/anvilry](https://github.com/sairam0424/anvilry)
 <!--END_SECTION:activity-->
 
 ---
