@@ -182,11 +182,11 @@ Full details (versions, downloads, license) are in the Open Source Packages tabl
 ### 📡 Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#3](https://github.com/sairam0424/kaan-machine-health/pull/3) in [sairam0424/kaan-machine-health](https://github.com/sairam0424/kaan-machine-health)
-2. 💪 Opened PR [#3](https://github.com/sairam0424/kaan-machine-health/pull/3) in [sairam0424/kaan-machine-health](https://github.com/sairam0424/kaan-machine-health)
-3. 🎉 Merged PR [#2](https://github.com/sairam0424/kaan-machine-health/pull/2) in [sairam0424/kaan-machine-health](https://github.com/sairam0424/kaan-machine-health)
-4. 💪 Opened PR [#2](https://github.com/sairam0424/kaan-machine-health/pull/2) in [sairam0424/kaan-machine-health](https://github.com/sairam0424/kaan-machine-health)
-5. 🎉 Merged PR [#1](https://github.com/sairam0424/kaan-machine-health/pull/1) in [sairam0424/kaan-machine-health](https://github.com/sairam0424/kaan-machine-health)
+1. 🎉 Merged PR [#30](https://github.com/sairam0424/yakiire/pull/30) in [sairam0424/yakiire](https://github.com/sairam0424/yakiire)
+2. 💪 Opened PR [#30](https://github.com/sairam0424/yakiire/pull/30) in [sairam0424/yakiire](https://github.com/sairam0424/yakiire)
+3. 🎉 Merged PR [#29](https://github.com/sairam0424/yakiire/pull/29) in [sairam0424/yakiire](https://github.com/sairam0424/yakiire)
+4. 💪 Opened PR [#29](https://github.com/sairam0424/yakiire/pull/29) in [sairam0424/yakiire](https://github.com/sairam0424/yakiire)
+5. 🎉 Merged PR [#28](https://github.com/sairam0424/yakiire/pull/28) in [sairam0424/yakiire](https://github.com/sairam0424/yakiire)
 <!--END_SECTION:activity-->
 
 ---
