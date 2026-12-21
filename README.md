@@ -199,9 +199,9 @@ Full details (versions, downloads, license) are in the Open Source Packages tabl
 | Metric | Value |
 |---|---|
 | Versioned releases shipped | **196** across 11 projects |
-| PRs merged (career total) | **2,107** |
-| Repositories contributed to | **66** (all-time, all contribution types) |
-| Contributions (last 12 months) | **14.2K+** |
+| PRs merged (career total) | **2,156** |
+| Repositories contributed to | **68** (all-time, all contribution types) |
+| Contributions (last 12 months) | **14.6K+** |
 <!--END_SECTION:track-record-->
 
 ---
