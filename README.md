@@ -1,8 +1,8 @@
 <h1 align="center">Sairam Ugge</h1>
-<h2 align="center">GenAI &amp; Backend Engineer @Ascendion · Multi-Agent LLM Orchestration · RAG · Event-Driven Backends</h2>
+<h2 align="center">AI Engineer @Ascendion · Multi-Agent LLM Systems · RAG · Event-Driven Backends</h2>
 <p align="center">Python · Go · FastAPI · gRPC &nbsp;|&nbsp; Open-Source AI Infrastructure &nbsp;|&nbsp; 📍 Hyderabad, India</p>
 
-<p align="center"><em>One AI-native developer-tooling stack, end to end — code intelligence (trelix, Graph-Forge), execution (ag-bash), orchestration (MindForge, ContextOS, Agent-Forge), and production safety (Tombstone, RateCap) — plus the LLM infrastructure underneath it (kelvran) and the MCP servers that connect it to agents (mcpsmiths).</em></p>
+<p align="center"><em>Open-source AI developer tooling: code intelligence (trelix, Graph-Forge), an LLM gateway (Kelvran), MCP servers (mcpsmiths), agent frameworks (MindForge, ContextOS, Agent-Forge) and production safety (Tombstone, RateCap).</em></p>
 
 <!-- <p align="center">
   <img src="https://komarev.com/ghpvc/?username=sairam0424&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
@@ -18,20 +18,19 @@
 
 ### 🚀 About Me
 
-- 🧠 **GenAI & Backend Engineer @Ascendion** (Jun 2024 – Present) — I build multi-agent LLM systems and event-driven backends that ship to real production traffic.
-- 🤖 **Co-built and production-hardened Pensieve**, an AI process-orchestration engine — multi-agent LLM workflows, human-in-the-loop approval gates, real-time streaming, and governed LLM routing across cloud providers. *(2K+ daily users across domains.)*
-- 🧩 **AAVA Code (AI coding plugin for VS Code)** — *architected the backend* and re-architected a single-agent prototype into a multi-agent orchestration system (Main-Agent + sub-agent via crewAI flows; 150+ skills, 40+ tools, ~60 commands); also contributed to the VS Code frontend. *(3K+ daily users across 5+ client environments.)*
-- 🔁 **Co-built a prompt-driven execution engine** (LLM agent orchestration with RAG + ReAct) — raised first-pass acceptance from 65% to 85% and cut planning from 1.5h to 15min. *(1.5K+ users.)*
-- ⚙️ **Owned backend systems end-to-end** (API design, data modeling, event-driven pipelines) — a decoupled Redis Streams + SSE pub/sub replaced client polling, cutting latency to sub-150ms. *(10K+ events/day for 2.5K+ users.)*
-- 🎨 Co-built a **GenAI wireframe generator** (PRDs/sketches/prompts → production-ready UI artifacts) and a **prompt-to-React system** (wireframes → modular components + routing); also **led a React → Angular re-architecture** with an SSE-driven real-time backend that cut UI load latency ~30%.
-- 🛠️ Open-source builder — author of **[MindForge](https://github.com/sairam0424/MindForge), [trelix](https://github.com/sairam0424/trelix), [Tombstone](https://github.com/sairam0424/Tombstone), Graph-Forge *(private)*, Agent-Forge *(private)*, [ContextOS](https://github.com/sairam0424/ContextOS), [ag-bash](https://github.com/sairam0424/ag-bash) & more** — agent frameworks, code-intelligence engines, production-reliability tooling, and AI-native infrastructure spanning personal projects and the **[kelvran](https://github.com/kelvran)**/**[mcpsmiths](https://github.com/mcpsmiths)** orgs. *(See Featured Projects below.)*
-- 🏆 Competitive programmer — **Google Code Jam '23** (AIR 420; 3,687 / 85,000+), **Meta Hacker Cup '22**, **Flipkart GRiD '22** top tier; mentored 250–300 students in DSA.
+- 🧠 **AI and backend engineer at Ascendion** (Jun 2024 – Present), currently Senior Associate Engineer. I build multi-agent LLM systems and the event-driven backends that run them.
+- 🧩 **Part of the team building AAVA**, Ascendion's agent orchestration platform. I extended the multi-agent loop and Python/FastAPI backend of AAVA Code, its AI coding assistant for VS Code, and built a skill system that versions, recommends and runs agent skills, with a per-user marketplace.
+- 📏 **Agent memory and evals**: built memory with user-approved updates, and designed an evals engine that tracks task pass rates, token use, latency and cost, plus an A/B harness for backend changes.
+- ⚙️ **Event-driven backends**: contributed to an AI process-orchestration engine (LLM routing, Kafka streaming, retries, cost tracking, tests), and built a broker-pluggable event layer (Redis Streams, Kafka/MSK, RabbitMQ) that streams over Server-Sent Events.
+- 🎨 **Front end**: built Angular features for a GenAI wireframe and React app generator.
+- 🛠️ Open-source builder — author of **[MindForge](https://github.com/sairam0424/MindForge), [trelix](https://github.com/sairam0424/trelix), [Tombstone](https://github.com/sairam0424/Tombstone), Graph-Forge *(private)*, Agent-Forge *(private)*, [ContextOS](https://github.com/sairam0424/ContextOS) & more** — agent frameworks, code-intelligence engines, production-reliability tooling, and AI-native infrastructure spanning personal projects and the **[kelvran](https://github.com/kelvran)**/**[mcpsmiths](https://github.com/mcpsmiths)** orgs. *(See Featured Projects below.)*
+- 🏆 Solo hackathon builds: **Top 500 finalist**, Scaler x Wispr Flow (Dec 2026), and **Top 100**, iQOO Builders Cup 2026. Competitive programming: **Google Code Jam 2023** (rank 3,687) and **Meta Hacker Cup 2022** (rank 4,048). Mentored 250–300 students in DSA.
 - 🌱 Currently going deeper on **multi-agent orchestration, RAG, and distributed-systems design**.
-- 📫 Reach me at **uggesairam0000@gmail.com** · 📄 [Resume](http://bit.ly/4rTi7s0) · 💼 [LinkedIn](https://linkedin.com/in/sairam0424)
+- 📫 Reach me at **uggesairam0000@gmail.com** · 💼 [LinkedIn](https://linkedin.com/in/sairam0424)
 
 ### 🔭 Now
 
-- Pushing trelix, ag-bash, and MindForge through their next hardening + release cycle
+- Pushing trelix and MindForge through their next hardening + release cycle
 - Growing kelvran's gateway/evals and mcpsmiths' MCP servers past solo-maintainer scale.
 
 ---
@@ -48,17 +47,16 @@ Open-source AI infrastructure I build in the open — agent frameworks, code-int
 
 | Project | What it is & Tech |
 |---------|-------------------|
-| **[trelix](https://github.com/sairam0424/trelix)** · `1,881 commits` | Fast, reliable code intelligence — Tree-sitter AST parsing, contextual hybrid search, adaptive query planning, call-graph expansion & LLM synthesis across 20+ languages with zero infra. Ships as a PyPI CLI, a multi-arch Docker image (`ghcr.io/sairam0424/trelix`), MCP/LangChain/LlamaIndex retriever packages, plus a GitHub Action (`trelix-index-action`) for CI-based repo indexing.<br>`Python` · `Tree-sitter` · `BM25` · `CLI` |
+| **[trelix](https://github.com/sairam0424/trelix)** · `1,881 commits` | Fast, reliable code intelligence — Tree-sitter AST parsing, contextual hybrid search, adaptive query planning, call-graph expansion & LLM synthesis with parsers for 11 programming languages and zero infra. Ships as a PyPI CLI, a multi-arch Docker image (`ghcr.io/sairam0424/trelix`), MCP/LangChain/LlamaIndex retriever packages, plus a GitHub Action (`trelix-index-action`) for CI-based repo indexing.<br>`Python` · `Tree-sitter` · `BM25` · `CLI` |
 | **[gRPC Microservices](https://github.com/sairam0424/gRPC-micro-services)** · `317 commits` — *Order Processing System* | Polyglot event-driven microservices — gRPC internal RPC + REST gateway, **etcd leader election**, **ACID inventory reservations**, a **Saga orchestrator**, metric-based read routing across PostgreSQL replicas, **Debezium/WAL CDC outbox**, Bloom filters, Redis caching, **DLQ + idempotency**, and observability via Envoy L7 (OpenTelemetry/Prometheus/Grafana).<br>`Go` · `Python` · `gRPC` · `PostgreSQL` · `Kafka` · `etcd` |
 | **Graph-Forge** · `574 commits` *(private)* | AI-native distributed code-intelligence platform — code modeled as a Neo4j knowledge graph + Chroma semantic embeddings, served by ~19 polyglot microservices over gRPC/REST. Kafka ingestion, Tree-Sitter AST parsing, full OpenTelemetry/Jaeger/Prometheus/Grafana stack via Envoy. RAG over massive codebases.<br>`Go` · `Python` · `gRPC` · `Neo4j` · `Chroma` · `Kafka` · `Next.js` |
-| **[ag-bash](https://github.com/sairam0424/ag-bash)** · `527 commits` | AI-native bash interpreter with fork-speculation (`bash.fork()`/`bash.speculate()` — parallel speculative execution with copy-on-write branches, a capability no peer sandboxed-shell project has) — exposed as the `@ag-bash/bash` shell engine plus an MCP server and an agent terminal bridge. Tree-sitter WASM parser, esbuild (ESM+CJS), WASM runtimes (CPython, QuickJS, SQLite3).<br>`TypeScript` · `WebAssembly` · `MCP` · `Tree-sitter` · `pnpm` |
 
 <details>
 <summary><strong>How trelix actually works</strong> (simplified from <a href="https://github.com/sairam0424/trelix#how-it-works">its own repo README</a> — the real pipeline has more optional legs than this)</summary>
 
 ```mermaid
 flowchart LR
-    A[Repository] --> B[Parser: 26 languages]
+    A[Repository] --> B[Tree-sitter parser]
     B --> C[Chunker + Embedder]
     C --> D[(Vector + SQLite index)]
 
@@ -77,11 +75,26 @@ flowchart LR
 
 </details>
 
+#### 🏁 Recent Hackathon Builds (solo)
+
+| Project | What it is & Tech |
+|---------|-------------------|
+| **[BolDiary](https://github.com/sairam0424/boldiary/tree/9d9dca4)** — *Top 500 finalist, Scaler x Wispr Flow* | Offline Hindi voice-to-record web app for ASHA health workers' home visits. It flags danger-sign words and saves a record only after the worker confirms it. Once built, it runs with no internet and no API keys. Hackathon demo, not clinically validated.<br>`Python` · `FastAPI` · `Vosk` · `Piper` · `SQLite` · `Docker` |
+| **[Kaan](https://github.com/sairam0424/kaan-machine-health)** · `82 commits` — *Top 100, iQOO Builders Cup* | Hold a phone to a pump, mill or motor for 30 seconds. After three checks Kaan knows that machine's own normal and shows what changed, in Hindi or English, offline. Prototype, not yet validated on real running machines.<br>`Kotlin` · `Jetpack Compose` · `Android` |
+
+#### 🏢 Organization Projects — [kelvran](https://github.com/kelvran) & [mcpsmiths](https://github.com/mcpsmiths)
+
+| Project | What it is & Tech |
+|---------|-------------------|
+| **[kelvran/gateway](https://github.com/kelvran/gateway)** · `867 commits` | Self-hosted LLM gateway in Go: one OpenAI-compatible API over five provider types, with virtual keys, budgets and a three-layer response cache (exact, normalized, lexical near-duplicate), plus an independently-versioned `evals` subsystem.<br>`Go` · `LLM Gateway` |
+| **[mcpsmiths/tracehub-mcp](https://github.com/mcpsmiths/tracehub-mcp)** | MCP server for querying OpenTelemetry traces across eight backends (Jaeger, Tempo, Traceloop, Datadog, Sentry, AWS X-Ray, New Relic, Honeycomb) for LLM application debugging. Started as a fork of [Traceloop's opentelemetry-mcp-server](https://github.com/traceloop/opentelemetry-mcp-server) (Apache 2.0).<br>`Python` · `MCP` · `OpenTelemetry` |
+| **[mcpsmiths/cost-guard-mcp](https://github.com/mcpsmiths/cost-guard-mcp)** · `233 commits` | Pre-flight query cost and result-size guardrails for AI agents across BigQuery, Snowflake, and Databricks.<br>`Python` · `MCP` |
+
 #### 🛡️ Production Reliability & Delivery
 
 | Project | What it is & Tech |
 |---------|-------------------|
-| **[Tombstone](https://github.com/sairam0424/Tombstone)** · `1,034 commits` | Production intelligence layer for feature flags at scale — blast-radius gating, circuit-breaker auto-rollback, Merkle-linked audit log, causal incident correlation ("What Changed?"), and Knight Capital–style tombstoning of stale flags. Polyglot monorepo.<br>`Go` · `Python` · `TypeScript` · `PostgreSQL` · `Redis` |
+| **[Tombstone](https://github.com/sairam0424/Tombstone)** · `1,034 commits` | Production intelligence layer for feature flags at scale — blast-radius gating, circuit-breaker auto-rollback, Merkle-linked audit log, causal incident correlation ("What Changed?"), and Knight Capital–style tombstoning of stale flags. Polyglot monorepo. Listed among the interested organizations in [CNCF OpenFeature's community repo](https://github.com/open-feature/community/pull/554).<br>`Go` · `Python` · `TypeScript` · `PostgreSQL` · `Redis` |
 | **[RateCap](https://github.com/sairam0424/RateCap)** · `347 commits` | Faithful open-source recreation of Stripe's four-tier rate-limiter and load-shedder architecture, built as a hybrid core-engine + sidecar system.<br>`Go` · `API Gateway` · `Distributed Systems` |
 
 #### 🤖 Agent Frameworks & Infrastructure
@@ -92,14 +105,6 @@ flowchart LR
 | **Agent-Forge** · `209 commits` *(private)* | Framework-agnostic, self-improving AI agent infrastructure — a Karpathy-style propose/eval/score/commit-or-revert loop over a mutable markdown agent spec (`AGENT.md`), git-versioned, with an LLM-judge eval harness and held-out validation to guard against overfitting.<br>`Python` · `FastAPI` · `pgvector` · `Celery` · `MCP` · `Docker` |
 | **[ContextOS](https://github.com/sairam0424/ContextOS)** · `235 commits` | Intelligence layer for autonomous AI agents — SQLite/vector indexing, multi-agent orchestration, and resilience. Ships as core/CLI/MCP npm packages (`@context-os/*`) plus a spatial dashboard.<br>`TypeScript` · `SQLite` · `vector search` · `MCP` · `React` · `Three.js` |
 
-#### 🏢 Organization Projects — [kelvran](https://github.com/kelvran) & [mcpsmiths](https://github.com/mcpsmiths)
-
-| Project | What it is & Tech |
-|---------|-------------------|
-| **[kelvran/gateway](https://github.com/kelvran/gateway)** · `867 commits` | Unified AI infrastructure platform — LLM gateway with an embedded multi-layer cache, plus an independently-versioned `evals` subsystem.<br>`Go` |
-| **[mcpsmiths/tracehub-mcp](https://github.com/mcpsmiths/tracehub-mcp)** · `335 commits` | MCP server for querying OpenTelemetry traces across multiple observability backends (Jaeger, Tempo, Traceloop, Datadog) for LLM application debugging.<br>`Python` · `MCP` · `OpenTelemetry` |
-| **[mcpsmiths/cost-guard-mcp](https://github.com/mcpsmiths/cost-guard-mcp)** · `233 commits` | Pre-flight query cost and result-size guardrails for AI agents across BigQuery, Snowflake, and Databricks.<br>`Python` · `MCP` |
-
 #### 🛠️ Tooling & Lab
 
 | Project | What it is & Tech |
@@ -109,42 +114,27 @@ flowchart LR
 | **[Not-Humans-Lab](https://github.com/sairam0424/not-humans-lab)** | Umbrella docs tying together the Not-Humans-Lab suite: [daily-dose](https://github.com/sairam0424/daily-dose) (`247 commits`, AI-curated tech digest) and [nh-deck](https://github.com/sairam0424/nh-deck) (`58 commits`, Markdown slide-deck CLI), plus [nh-skills](https://github.com/sairam0424/nh-skills) (Not-Humans skills for Claude Code, shipping `nh-chaos-monkey`).<br>`TypeScript` · `Astro` · `CLI` |
 | **Not-Humans** · `400 commits` *(private)* | Thin root workspace federating independent AI-infra sub-projects (SkillStack, Deep-Research, Agent-Hub, rate-limit-observatory) — polyglot Turborepo/pnpm + Next.js, Python (uv + Temporal + FastAPI), and Go services with a Qdrant vector store.<br>`TypeScript` · `Python` · `Go` · `Temporal` · `Qdrant` |
 
-#### 🌐 Portfolio & Edge Projects
+#### 🌐 Edge Projects
 
 | Project | What it is & Tech |
 |---------|-------------------|
-| **[anvilry](https://github.com/sairam0424/anvilry)** · `987 commits` | Engineering portfolio with four switchable experiences over one content source — SSG classic site, AI concierge chat (RAG-grounded, AWS Bedrock), WebGL Build Graph, and a keyboard-native developer terminal. Exposes a read-only MCP server.<br>`Next.js 16` · `React 19` · `TypeScript` · `Tailwind v4` · `R3F` |
 | **[Thunderboard-Labs](https://github.com/sairam0424/Thunderboard-Labs)** · `38 commits` | On-device TinyML on the Silicon Labs Thunderboard Sense 2 (EFR32MG12, no NPU) — an 85%-accurate IMU gesture recognizer running fully on-chip at ~87.5ms.<br>`Embedded ML` · `Cortex-M4` · `Edge Impulse` |
 
 ---
 
 ### 🔌 MCP Servers
 
-Five Model Context Protocol servers, spanning agent orchestration, shell execution, code search, distributed tracing, and query-cost guardrails:
+Selected Model Context Protocol servers, spanning agent orchestration, shell execution, code search, distributed tracing, and query-cost guardrails:
 
 | Server | What it connects | Install |
 |---|---|---|
 | [`mindforge-mcp-server`](https://github.com/sairam0424/MindForge) | The MindForge engine over MCP — knowledge graph, project health, audit log | `npx mindforge-mcp-server` |
-| [`@ag-bash/mcp-server`](https://github.com/sairam0424/ag-bash) | AI-native sandboxed bash — agents get a real, observable shell | `npx @ag-bash/mcp-server` |
+| [`@ag-bash/mcp-server`](https://github.com/sairam0424/ag-bash) | AI-native sandboxed bash, built on Vercel Labs' [just-bash](https://github.com/vercel-labs/just-bash) — agents get a real, observable shell | `npx @ag-bash/mcp-server` |
 | [`trelix-mcp`](https://pypi.org/project/trelix-mcp/) | Semantic code search for Claude Code, Cursor, Windsurf | `pip install trelix-mcp` |
-| [`tracehub-mcp`](https://pypi.org/project/tracehub-mcp/) | Query distributed traces across Jaeger, Tempo, Traceloop, Datadog | `uvx tracehub-mcp` |
+| [`tracehub-mcp`](https://pypi.org/project/tracehub-mcp/) | Query traces across eight backends, including Jaeger, Tempo and Datadog (fork of Traceloop's server) | `uvx tracehub-mcp` |
 | [`cost-guard-mcp`](https://pypi.org/project/cost-guard-mcp/) | Pre-flight cost/result-size guardrails for BigQuery, Snowflake, Databricks | `uvx cost-guard-mcp` |
 
 Full details (versions, downloads, license) are in the Open Source Packages table below; also browsable on the [official MCP Registry](https://registry.modelcontextprotocol.io).
-
----
-
-### 🔥 Recent Highlights
-
-- **MindForge v12.0.0** (2026-09-24) — described in its changelog as the first release aimed at real external users; a second, self-run 8-agent release-readiness audit found 1 CRITICAL and 4 HIGH findings (a misleading install banner, a script crash and missing regression tests; none a vulnerability), all fixed before the tag.
-- **trelix v3.4.1** (2026-09-27) — closed a CRITICAL symlink-following vulnerability that could leak local secrets to a third-party vision API, alongside shipping new raster-image indexing with LLM vision captioning (v3.4.0).
-- **ag-bash** (2026-09-24 to 2026-09-25) — got the Ubuntu, macOS and Windows test jobs green by fixing Windows path-handling bugs and a macOS test-runner memory leak, then merged a 9-phase backlog to main that included MCP tool-output sanitization and a default flip of `destructivePolicy` from warn to block.
-- **Tombstone v2.0.1** (2026-09-09) — shipped after running the full v2.0.0 stack locally (Postgres, PgBouncer, Redis, gateway, evaluator and a headless browser on the dashboard) surfaced 10 previously undiscovered bugs, the most severe being PgBouncer transaction-pooling races under concurrent load.
-- **ContextOS (@context-os/core 1.13.2)** (2026-05-25) — moved the Gemini API key out of the request URL into a header so it no longer appears in URLs or logs, and added MCP prompts, a `graph_query` tool and agent-to-agent messaging (`workspace_notify`).
-- **kelvran** (2026-09-21 to 09-22) — 5 releases in two days (gateway v0.14.0→v0.14.2, evals v0.10.0→v0.10.1) fixing 2 CRITICAL + a HIGH-severity SSE error-swallowing bug found via back-to-back self-run audits, alongside a pilot against real AWS Bedrock.
-- **mcpsmiths/cost-guard-mcp v0.2.0** (2026-09-17) — first release with a third query-cost engine (Databricks) and a fix for a CRITICAL secret-redaction bug (only the first word of a multi-word secret was redacted) found by a full-repo audit, raising coverage to 98.4%.
-- **mcpsmiths/tracehub-mcp v0.2.2** (2026-09-12) — a live end-to-end run against a real Jaeger container and the published package found that spans carrying `gen_ai.response.finish_reasons` were silently dropped from Jaeger and Tempo results; fixed in v0.2.2, 45 minutes after v0.2.1.
-- **CNCF OpenFeature** — added Tombstone to the interested-organizations list in the community repo of OpenFeature, a CNCF Incubating project ([PR #554](https://github.com/open-feature/community/pull/554), merged 2026-08-18).
 
 ---
 
@@ -214,7 +204,6 @@ Live [OSSF Scorecard](https://scorecard.dev) scores — an automated, independen
 |---|---|
 | [kelvran/gateway](https://github.com/kelvran/gateway) | [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/kelvran/gateway/badge)](https://scorecard.dev/viewer/?uri=github.com/kelvran/gateway) |
 | [ag-bash](https://github.com/sairam0424/ag-bash) | [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/sairam0424/ag-bash/badge)](https://scorecard.dev/viewer/?uri=github.com/sairam0424/ag-bash) |
-| [anvilry](https://github.com/sairam0424/anvilry) | [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/sairam0424/anvilry/badge)](https://scorecard.dev/viewer/?uri=github.com/sairam0424/anvilry) |
 | [mcpsmiths/cost-guard-mcp](https://github.com/mcpsmiths/cost-guard-mcp) | [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/mcpsmiths/cost-guard-mcp/badge)](https://scorecard.dev/viewer/?uri=github.com/mcpsmiths/cost-guard-mcp) |
 | [Inkforge](https://github.com/sairam0424/Inkforge) | [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/sairam0424/Inkforge/badge)](https://scorecard.dev/viewer/?uri=github.com/sairam0424/Inkforge) |
 | [RateCap](https://github.com/sairam0424/RateCap) | [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/sairam0424/RateCap/badge)](https://scorecard.dev/viewer/?uri=github.com/sairam0424/RateCap) |
@@ -235,12 +224,12 @@ Live [OSSF Scorecard](https://scorecard.dev) scores — an automated, independen
 |---|---|---|---|---|
 | [`mindforge-cc`](https://www.npmjs.com/package/mindforge-cc) (npm) | [![mindforge-cc npm version](https://img.shields.io/npm/v/mindforge-cc.svg)](https://www.npmjs.com/package/mindforge-cc) | [![mindforge-cc npm downloads](https://img.shields.io/npm/dm/mindforge-cc.svg)](https://www.npmjs.com/package/mindforge-cc) | ![mindforge-cc license](https://img.shields.io/npm/l/mindforge-cc.svg) | [![MindForge CI status](https://github.com/sairam0424/MindForge/actions/workflows/mindforge-ci.yml/badge.svg)](https://github.com/sairam0424/MindForge/actions/workflows/mindforge-ci.yml) |
 | [`mindforge-mcp-server`](https://www.npmjs.com/package/mindforge-mcp-server) (npm) | [![mindforge-mcp-server npm version](https://img.shields.io/npm/v/mindforge-mcp-server.svg)](https://www.npmjs.com/package/mindforge-mcp-server) | [![mindforge-mcp-server npm downloads](https://img.shields.io/npm/dm/mindforge-mcp-server.svg)](https://www.npmjs.com/package/mindforge-mcp-server) | ![mindforge-mcp-server license](https://img.shields.io/npm/l/mindforge-mcp-server.svg) | *(same pipeline as mindforge-cc)* |
-| [`@ag-bash/bash`](https://www.npmjs.com/package/@ag-bash/bash) (npm) | [![@ag-bash/bash npm version](https://img.shields.io/npm/v/@ag-bash/bash.svg)](https://www.npmjs.com/package/@ag-bash/bash) | [![@ag-bash/bash npm downloads](https://img.shields.io/npm/dm/@ag-bash/bash.svg)](https://www.npmjs.com/package/@ag-bash/bash) | ![@ag-bash/bash license](https://img.shields.io/npm/l/@ag-bash/bash.svg) | [![ag-bash CI status](https://github.com/sairam0424/ag-bash/actions/workflows/tests.yml/badge.svg?branch=develop)](https://github.com/sairam0424/ag-bash/actions/workflows/tests.yml) |
+| [`@ag-bash/bash`](https://www.npmjs.com/package/@ag-bash/bash) (npm), built on [just-bash](https://github.com/vercel-labs/just-bash) | [![@ag-bash/bash npm version](https://img.shields.io/npm/v/@ag-bash/bash.svg)](https://www.npmjs.com/package/@ag-bash/bash) | [![@ag-bash/bash npm downloads](https://img.shields.io/npm/dm/@ag-bash/bash.svg)](https://www.npmjs.com/package/@ag-bash/bash) | ![@ag-bash/bash license](https://img.shields.io/npm/l/@ag-bash/bash.svg) | [![ag-bash CI status](https://github.com/sairam0424/ag-bash/actions/workflows/tests.yml/badge.svg?branch=develop)](https://github.com/sairam0424/ag-bash/actions/workflows/tests.yml) |
 | [`@ag-bash/mcp-server`](https://www.npmjs.com/package/@ag-bash/mcp-server) (npm) | [![@ag-bash/mcp-server npm version](https://img.shields.io/npm/v/@ag-bash/mcp-server.svg)](https://www.npmjs.com/package/@ag-bash/mcp-server) | [![@ag-bash/mcp-server npm downloads](https://img.shields.io/npm/dm/@ag-bash/mcp-server.svg)](https://www.npmjs.com/package/@ag-bash/mcp-server) | ![@ag-bash/mcp-server license](https://img.shields.io/npm/l/@ag-bash/mcp-server.svg) | *(same monorepo as @ag-bash/bash)* |
 | [`@ag-bash/agent-bridge`](https://www.npmjs.com/package/@ag-bash/agent-bridge) (npm) | [![@ag-bash/agent-bridge npm version](https://img.shields.io/npm/v/@ag-bash/agent-bridge.svg)](https://www.npmjs.com/package/@ag-bash/agent-bridge) | [![@ag-bash/agent-bridge npm downloads](https://img.shields.io/npm/dm/@ag-bash/agent-bridge.svg)](https://www.npmjs.com/package/@ag-bash/agent-bridge) | ![@ag-bash/agent-bridge license](https://img.shields.io/npm/l/@ag-bash/agent-bridge.svg) | *(same monorepo as @ag-bash/bash)* |
-| [`@context-os/core`](https://www.npmjs.com/package/@context-os/core) (npm) | [![@context-os/core npm version](https://img.shields.io/npm/v/@context-os/core.svg)](https://www.npmjs.com/package/@context-os/core) | [![@context-os/core npm downloads](https://img.shields.io/npm/dm/@context-os/core.svg)](https://www.npmjs.com/package/@context-os/core) | *(registry `license` field is null — pending fix)* | *(CI omitted — no green run in 19 attempts on develop, 2026-06-12 to 2026-11-06; last commit 2026-11-06)* |
-| [`@context-os/cli`](https://www.npmjs.com/package/@context-os/cli) (npm) | [![@context-os/cli npm version](https://img.shields.io/npm/v/@context-os/cli.svg)](https://www.npmjs.com/package/@context-os/cli) | [![@context-os/cli npm downloads](https://img.shields.io/npm/dm/@context-os/cli.svg)](https://www.npmjs.com/package/@context-os/cli) | *(same registry gap as @context-os/core)* | *(same pipeline as @context-os/core)* |
-| [`@context-os/mcp`](https://www.npmjs.com/package/@context-os/mcp) (npm) | [![@context-os/mcp npm version](https://img.shields.io/npm/v/@context-os/mcp.svg)](https://www.npmjs.com/package/@context-os/mcp) | [![@context-os/mcp npm downloads](https://img.shields.io/npm/dm/@context-os/mcp.svg)](https://www.npmjs.com/package/@context-os/mcp) | *(same registry gap as @context-os/core)* | *(same pipeline as @context-os/core)* |
+| [`@context-os/core`](https://www.npmjs.com/package/@context-os/core) (npm) | [![@context-os/core npm version](https://img.shields.io/npm/v/@context-os/core.svg)](https://www.npmjs.com/package/@context-os/core) | [![@context-os/core npm downloads](https://img.shields.io/npm/dm/@context-os/core.svg)](https://www.npmjs.com/package/@context-os/core) | — | — |
+| [`@context-os/cli`](https://www.npmjs.com/package/@context-os/cli) (npm) | [![@context-os/cli npm version](https://img.shields.io/npm/v/@context-os/cli.svg)](https://www.npmjs.com/package/@context-os/cli) | [![@context-os/cli npm downloads](https://img.shields.io/npm/dm/@context-os/cli.svg)](https://www.npmjs.com/package/@context-os/cli) | — | — |
+| [`@context-os/mcp`](https://www.npmjs.com/package/@context-os/mcp) (npm) | [![@context-os/mcp npm version](https://img.shields.io/npm/v/@context-os/mcp.svg)](https://www.npmjs.com/package/@context-os/mcp) | [![@context-os/mcp npm downloads](https://img.shields.io/npm/dm/@context-os/mcp.svg)](https://www.npmjs.com/package/@context-os/mcp) | — | — |
 | [`trelix`](https://pypi.org/project/trelix/) (PyPI) | [![trelix PyPI version](https://img.shields.io/pypi/v/trelix.svg)](https://pypi.org/project/trelix/) | [![trelix PyPI downloads](https://static.pepy.tech/badge/trelix)](https://pepy.tech/project/trelix) | ![trelix license](https://img.shields.io/pypi/l/trelix.svg) | [![trelix CI status](https://github.com/sairam0424/trelix/actions/workflows/ci.yml/badge.svg)](https://github.com/sairam0424/trelix/actions/workflows/ci.yml) |
 | [`trelix-mcp`](https://pypi.org/project/trelix-mcp/) (PyPI) | [![trelix-mcp PyPI version](https://img.shields.io/pypi/v/trelix-mcp.svg)](https://pypi.org/project/trelix-mcp/) | [![trelix-mcp PyPI downloads](https://static.pepy.tech/badge/trelix-mcp)](https://pepy.tech/project/trelix-mcp) | ![trelix-mcp license](https://img.shields.io/pypi/l/trelix-mcp.svg) | *(same release train as trelix)* |
 | [`trelix-langchain`](https://pypi.org/project/trelix-langchain/) (PyPI) | [![trelix-langchain PyPI version](https://img.shields.io/pypi/v/trelix-langchain.svg)](https://pypi.org/project/trelix-langchain/) | [![trelix-langchain PyPI downloads](https://static.pepy.tech/badge/trelix-langchain)](https://pepy.tech/project/trelix-langchain) | ![trelix-langchain license](https://img.shields.io/pypi/l/trelix-langchain.svg) | *(same release train as trelix)* |
@@ -496,13 +485,14 @@ Live [OSSF Scorecard](https://scorecard.dev) scores — an automated, independen
 
 ---
 
-### 🏆 Competitive Programming
+### 🏆 Hackathons & Competitive Programming
 
-- 🥇 **Google Code Jam 2023 — AIR 420 (3,687 / 85,000+)**
+- 🥇 **Scaler x Wispr Flow "India Runs on Voice"** (Dec 2026) — Top 500 finalist, solo
+- 🥇 **iQOO Builders Cup 2026** — Top 100, solo
+- 🏅 Google Code Jam 2023 — rank 3,687
 - 🏅 Meta Hacker Cup 2022 — Global Rank 4,048 / 70,000+
-- 🏅 Flipkart Grid 2022 — Rank 1,325 / 40,000+
-- 👨‍🏫 Mentored 250+ students in Data Structures & Algorithms
-- 🏅 GitHub Achievements: [Pull Shark (gold)](https://github.com/sairam0424?tab=achievements), Pair Extraordinaire (gold), Quickdraw, YOLO
+- 👨‍🏫 Mentored 250–300 students in Data Structures & Algorithms
+- 🏅 GitHub Achievements: [Pull Shark (gold)](https://github.com/sairam0424?tab=achievements), Pair Extraordinaire (gold)
 
 ---
 
@@ -557,7 +547,7 @@ Live [OSSF Scorecard](https://scorecard.dev) scores — an automated, independen
 
 ### ☕ Support Me
 
-MindForge, trelix, ag-bash, and the other projects above are built and maintained solo, outside full-time work — if any of them save you time, a coffee is genuinely appreciated (never expected).
+MindForge, trelix, and the other projects above are maintained solo, outside full-time work — if any of them save you time, a coffee is genuinely appreciated (never expected).
 
 <p><a href="https://www.buymeacoffee.com/sairam"> <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="40" alt="Buy me a coffee"/></a>
 <a href="https://ko-fi.com/sairam"> <img src="https://cdn.ko-fi.com/cdn/kofi3.png?v=3" height="40" alt="Ko-fi"/></a></p>
