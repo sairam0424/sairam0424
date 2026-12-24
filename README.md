@@ -172,11 +172,11 @@ Full details (versions, downloads, license) are in the Open Source Packages tabl
 ### 📡 Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🚀 Published release [Kaan 0.6.0](https://github.com/sairam0424/kaan-machine-health/releases/tag/v0.6.0) in [sairam0424/kaan-machine-health](https://github.com/sairam0424/kaan-machine-health)
-2. 🎉 Merged PR [#15](https://github.com/sairam0424/kaan-machine-health/pull/15) in [sairam0424/kaan-machine-health](https://github.com/sairam0424/kaan-machine-health)
-3. 💪 Opened PR [#15](https://github.com/sairam0424/kaan-machine-health/pull/15) in [sairam0424/kaan-machine-health](https://github.com/sairam0424/kaan-machine-health)
-4. ❌ Closed PR [#12](https://github.com/sairam0424/kaan-machine-health/pull/12) in [sairam0424/kaan-machine-health](https://github.com/sairam0424/kaan-machine-health)
-5. 🗣 Commented on [#12](https://github.com/sairam0424/kaan-machine-health/pull/12#issuecomment-8001375014) in [sairam0424/kaan-machine-health](https://github.com/sairam0424/kaan-machine-health)
+1. 🎉 Merged PR [#394](https://github.com/sairam0424/anvilry/pull/394) in [sairam0424/anvilry](https://github.com/sairam0424/anvilry)
+2. 💪 Opened PR [#394](https://github.com/sairam0424/anvilry/pull/394) in [sairam0424/anvilry](https://github.com/sairam0424/anvilry)
+3. 🚀 Published release [Kaan 0.6.0](https://github.com/sairam0424/kaan-machine-health/releases/tag/v0.6.0) in [sairam0424/kaan-machine-health](https://github.com/sairam0424/kaan-machine-health)
+4. 🎉 Merged PR [#15](https://github.com/sairam0424/kaan-machine-health/pull/15) in [sairam0424/kaan-machine-health](https://github.com/sairam0424/kaan-machine-health)
+5. 💪 Opened PR [#15](https://github.com/sairam0424/kaan-machine-health/pull/15) in [sairam0424/kaan-machine-health](https://github.com/sairam0424/kaan-machine-health)
 <!--END_SECTION:activity-->
 
 ---
