@@ -172,11 +172,11 @@ Full details (versions, downloads, license) are in the Open Source Packages tabl
 ### 📡 Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#394](https://github.com/sairam0424/anvilry/pull/394) in [sairam0424/anvilry](https://github.com/sairam0424/anvilry)
-2. 💪 Opened PR [#394](https://github.com/sairam0424/anvilry/pull/394) in [sairam0424/anvilry](https://github.com/sairam0424/anvilry)
-3. 🚀 Published release [Kaan 0.6.0](https://github.com/sairam0424/kaan-machine-health/releases/tag/v0.6.0) in [sairam0424/kaan-machine-health](https://github.com/sairam0424/kaan-machine-health)
-4. 🎉 Merged PR [#15](https://github.com/sairam0424/kaan-machine-health/pull/15) in [sairam0424/kaan-machine-health](https://github.com/sairam0424/kaan-machine-health)
-5. 💪 Opened PR [#15](https://github.com/sairam0424/kaan-machine-health/pull/15) in [sairam0424/kaan-machine-health](https://github.com/sairam0424/kaan-machine-health)
+1. 🚀 Published release [v3.20.0 — public pages rewritten around contributions, plus BolDiary and Kaan](https://github.com/sairam0424/anvilry/releases/tag/v3.20.0) in [sairam0424/anvilry](https://github.com/sairam0424/anvilry)
+2. 🎉 Merged PR [#396](https://github.com/sairam0424/anvilry/pull/396) in [sairam0424/anvilry](https://github.com/sairam0424/anvilry)
+3. 🎉 Merged PR [#397](https://github.com/sairam0424/anvilry/pull/397) in [sairam0424/anvilry](https://github.com/sairam0424/anvilry)
+4. 💪 Opened PR [#397](https://github.com/sairam0424/anvilry/pull/397) in [sairam0424/anvilry](https://github.com/sairam0424/anvilry)
+5. 💪 Opened PR [#396](https://github.com/sairam0424/anvilry/pull/396) in [sairam0424/anvilry](https://github.com/sairam0424/anvilry)
 <!--END_SECTION:activity-->
 
 ---
