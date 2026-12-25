@@ -172,11 +172,11 @@ Full details (versions, downloads, license) are in the Open Source Packages tabl
 ### 📡 Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🚀 Published release [v3.20.0 — public pages rewritten around contributions, plus BolDiary and Kaan](https://github.com/sairam0424/anvilry/releases/tag/v3.20.0) in [sairam0424/anvilry](https://github.com/sairam0424/anvilry)
-2. 🎉 Merged PR [#396](https://github.com/sairam0424/anvilry/pull/396) in [sairam0424/anvilry](https://github.com/sairam0424/anvilry)
-3. 🎉 Merged PR [#397](https://github.com/sairam0424/anvilry/pull/397) in [sairam0424/anvilry](https://github.com/sairam0424/anvilry)
-4. 💪 Opened PR [#397](https://github.com/sairam0424/anvilry/pull/397) in [sairam0424/anvilry](https://github.com/sairam0424/anvilry)
-5. 💪 Opened PR [#396](https://github.com/sairam0424/anvilry/pull/396) in [sairam0424/anvilry](https://github.com/sairam0424/anvilry)
+1. 🎉 Merged PR [#51](https://github.com/sairam0424/yakiire/pull/51) in [sairam0424/yakiire](https://github.com/sairam0424/yakiire)
+2. 🎉 Merged PR [#50](https://github.com/sairam0424/yakiire/pull/50) in [sairam0424/yakiire](https://github.com/sairam0424/yakiire)
+3. 🎉 Merged PR [#49](https://github.com/sairam0424/yakiire/pull/49) in [sairam0424/yakiire](https://github.com/sairam0424/yakiire)
+4. 💪 Opened PR [#51](https://github.com/sairam0424/yakiire/pull/51) in [sairam0424/yakiire](https://github.com/sairam0424/yakiire)
+5. 💪 Opened PR [#50](https://github.com/sairam0424/yakiire/pull/50) in [sairam0424/yakiire](https://github.com/sairam0424/yakiire)
 <!--END_SECTION:activity-->
 
 ---
