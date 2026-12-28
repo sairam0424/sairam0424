@@ -80,7 +80,7 @@ flowchart LR
 | Project | What it is & Tech |
 |---------|-------------------|
 | **[BolDiary](https://github.com/sairam0424/boldiary/tree/9d9dca4)** — *Top 500 finalist, Scaler x Wispr Flow* | Offline Hindi voice-to-record web app for ASHA health workers' home visits. It flags danger-sign words and saves a record only after the worker confirms it. Once built, it runs with no internet and no API keys. Hackathon demo, not clinically validated.<br>`Python` · `FastAPI` · `Vosk` · `Piper` · `SQLite` · `Docker` |
-| **[Kaan](https://github.com/sairam0424/kaan-machine-health)** · `82 commits` — *Top 100, iQOO Builders Cup* | Hold a phone to a pump, mill or motor for 30 seconds. After three checks Kaan knows that machine's own normal and shows what changed, in Hindi or English, offline. Prototype, not yet validated on real running machines.<br>`Kotlin` · `Jetpack Compose` · `Android` |
+| **[Kaan](https://github.com/sairam0424/kaan-machine-health)** · `108 commits` — *Top 100, iQOO Builders Cup* | Hold a phone to a pump, mill or motor for 30 seconds. After three checks Kaan knows that machine's own normal and shows what changed, in Hindi or English, offline. Prototype, not yet validated on real running machines.<br>`Kotlin` · `Jetpack Compose` · `Android` |
 
 #### 🏢 Organization Projects — [kelvran](https://github.com/kelvran) & [mcpsmiths](https://github.com/mcpsmiths)
 
@@ -111,7 +111,7 @@ flowchart LR
 |---------|-------------------|
 | **[CommandVault](https://github.com/sairam0424/CommandVault)** · `198 commits` | Universal AI command manager — browse/search/organize slash commands, skills, agents, plugins, rules, and hooks across Claude Code, Cursor, Copilot, Windsurf, and Aider. Indexes 350+ items via a VS Code extension, an 18-command CLI, and a three-tier search engine.<br>`TypeScript` · `VS Code Extension` · `CLI` · `SQLite` |
 | **[Inkforge](https://github.com/sairam0424/Inkforge)** · `129 commits` | AI-powered article generation system — notes/topic/code → human-readable Markdown articles, published to Dev.to, Hashnode, Medium & more.<br>`TypeScript` · `Anthropic` · `AWS Bedrock` |
-| **[Not-Humans-Lab](https://github.com/sairam0424/not-humans-lab)** | Umbrella docs tying together the Not-Humans-Lab suite: [daily-dose](https://github.com/sairam0424/daily-dose) (`247 commits`, AI-curated tech digest) and [nh-deck](https://github.com/sairam0424/nh-deck) (`58 commits`, Markdown slide-deck CLI), plus [nh-skills](https://github.com/sairam0424/nh-skills) (Not-Humans skills for Claude Code, shipping `nh-chaos-monkey`).<br>`TypeScript` · `Astro` · `CLI` |
+| **[Not-Humans-Lab](https://github.com/sairam0424/not-humans-lab)** | Umbrella docs tying together the Not-Humans-Lab suite: [daily-dose](https://github.com/sairam0424/daily-dose) (`254 commits`, AI-curated tech digest) and [nh-deck](https://github.com/sairam0424/nh-deck) (`58 commits`, Markdown slide-deck CLI), plus [nh-skills](https://github.com/sairam0424/nh-skills) (Not-Humans skills for Claude Code, shipping `nh-chaos-monkey`).<br>`TypeScript` · `Astro` · `CLI` |
 | **Not-Humans** · `400 commits` *(private)* | Thin root workspace federating independent AI-infra sub-projects (SkillStack, Deep-Research, Agent-Hub, rate-limit-observatory) — polyglot Turborepo/pnpm + Next.js, Python (uv + Temporal + FastAPI), and Go services with a Qdrant vector store.<br>`TypeScript` · `Python` · `Go` · `Temporal` · `Qdrant` |
 
 #### 🌐 Edge Projects
