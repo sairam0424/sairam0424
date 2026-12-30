@@ -172,11 +172,11 @@ Full details (versions, downloads, license) are in the Open Source Packages tabl
 ### 📡 Recent Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#71](https://github.com/sairam0424/yakiire/pull/71) in [sairam0424/yakiire](https://github.com/sairam0424/yakiire)
-2. 🎉 Merged PR [#68](https://github.com/sairam0424/yakiire/pull/68) in [sairam0424/yakiire](https://github.com/sairam0424/yakiire)
-3. 🎉 Merged PR [#70](https://github.com/sairam0424/yakiire/pull/70) in [sairam0424/yakiire](https://github.com/sairam0424/yakiire)
-4. 🎉 Merged PR [#69](https://github.com/sairam0424/yakiire/pull/69) in [sairam0424/yakiire](https://github.com/sairam0424/yakiire)
-5. 🎉 Merged PR [#67](https://github.com/sairam0424/yakiire/pull/67) in [sairam0424/yakiire](https://github.com/sairam0424/yakiire)
+1. 🎉 Merged PR [#71](https://github.com/sairam0424/yakiire/pull/71) in [sairam0424/yakiire](https://github.com/sairam0424/yakiire)
+2. 💪 Opened PR [#71](https://github.com/sairam0424/yakiire/pull/71) in [sairam0424/yakiire](https://github.com/sairam0424/yakiire)
+3. 🎉 Merged PR [#68](https://github.com/sairam0424/yakiire/pull/68) in [sairam0424/yakiire](https://github.com/sairam0424/yakiire)
+4. 🎉 Merged PR [#70](https://github.com/sairam0424/yakiire/pull/70) in [sairam0424/yakiire](https://github.com/sairam0424/yakiire)
+5. 🎉 Merged PR [#69](https://github.com/sairam0424/yakiire/pull/69) in [sairam0424/yakiire](https://github.com/sairam0424/yakiire)
 <!--END_SECTION:activity-->
 
 ---
