@@ -172,11 +172,11 @@ Full details (versions, downloads, license) are in the Open Source Packages tabl
 ### 📡 Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#239](https://github.com/sairam0424/ag-bash/pull/239) in [sairam0424/ag-bash](https://github.com/sairam0424/ag-bash)
-2. 💪 Opened PR [#239](https://github.com/sairam0424/ag-bash/pull/239) in [sairam0424/ag-bash](https://github.com/sairam0424/ag-bash)
-3. 💪 Opened PR [#343](https://github.com/sairam0424/MindForge/pull/343) in [sairam0424/MindForge](https://github.com/sairam0424/MindForge)
-4. 🎉 Merged PR [#19](https://github.com/sairam0424/Thunderboard-Labs/pull/19) in [sairam0424/Thunderboard-Labs](https://github.com/sairam0424/Thunderboard-Labs)
-5. 💪 Opened PR [#19](https://github.com/sairam0424/Thunderboard-Labs/pull/19) in [sairam0424/Thunderboard-Labs](https://github.com/sairam0424/Thunderboard-Labs)
+1. 🎉 Merged PR [#240](https://github.com/sairam0424/ag-bash/pull/240) in [sairam0424/ag-bash](https://github.com/sairam0424/ag-bash)
+2. ℹ️ Reopened PR [#240](https://github.com/sairam0424/ag-bash/pull/240) in [sairam0424/ag-bash](https://github.com/sairam0424/ag-bash)
+3. ❌ Closed PR [#240](https://github.com/sairam0424/ag-bash/pull/240) in [sairam0424/ag-bash](https://github.com/sairam0424/ag-bash)
+4. 💪 Opened PR [#240](https://github.com/sairam0424/ag-bash/pull/240) in [sairam0424/ag-bash](https://github.com/sairam0424/ag-bash)
+5. 🎉 Merged PR [#239](https://github.com/sairam0424/ag-bash/pull/239) in [sairam0424/ag-bash](https://github.com/sairam0424/ag-bash)
 <!--END_SECTION:activity-->
 
 ---
